@@ -1,5 +1,7 @@
 # AI Job Agent
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FAI-Job-Agent-181717?style=flat-square&logo=github)](https://github.com/kalyan870/AI-Job-Agent) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/AI-Job-Agent) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://ai-job-agent-opal.vercel.app/)
+
 An AI-assisted job search toolkit that explores how intelligent systems can improve resume matching, fact verification, and decision support across career workflows.
 **Live link:** [https://ai-job-agent-opal.vercel.app/](https://ai-job-agent-opal.vercel.app/)
 
